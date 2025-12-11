@@ -1,0 +1,17 @@
+{
+  "name": "mmm-dockerstat",
+  "version": "1.0.1",
+  "description": "Module to check Docker container status running on a second Pi machine in same network, and display on first pi.",
+  "main": "MMM-Dockerstat.js",
+  "scripts": {
+    "test": "dockerstat"
+  },
+  "author": "Ragziesoft",
+  "url": "https://github.com/Ragziesoft/MMM-Dockerstat",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "ping": "^0.4.4",
+    "simple-ssh": "^1.0.0",
+    "winston": "^3.8.2"
+  }
+}

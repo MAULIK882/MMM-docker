@@ -1,0 +1,24 @@
+/* Magic Mirror Method: MMM-Dockerstat
+ * Config.txt - Example Configuration
+ */
+
+{
+    module: 'MMM-Dockerstat',
+    position: 'top_right',
+    header: 'Docker Status',
+    config: {
+        host: '192.168.1.50',   // IP of the remote Pi
+        user: 'pi',             // SSH Username
+        password: 'mypassword', // SSH Password (optional if using keys)
+        // sshKeyPath: '/home/pi/.ssh/id_rsa', // Optional: Path to private key
+        
+        interval: 60000,        // Check every 60 seconds
+        
+        // List of containers to show. Leave empty [] to show ALL.
+        containers: [
+            'magic_mirror',
+            'pihole',
+            'homeassistant'
+        ]
+    }
+}
